@@ -2,8 +2,8 @@
   "Author": "DriftlessDigits",
   "Name": "Balamb Garden",
   "InternalName": "BalambGarden",
-  "AssemblyVersion": "0.4.1.0",
-  "Description": "Gardening companion: stand by your garden and water, harvest, or replant a whole patch - or every ripe pot in the house - with one button, at a patient human pace. Keeps a ledger of what's planted where, when you watered it, and when it will be ripe (down to the afternoon). Tips watch your crossbreed pipelines and say when a chain is about to starve. /garden to open.",
+  "AssemblyVersion": "0.5.0.0",
+  "Description": "Gardening companion: stand by your garden and water, harvest, or replant a whole patch - or every ripe pot in the house - with one button, at a patient human pace. Keeps a ledger of what's planted where, when you watered it, and when it will be ripe (down to the afternoon). A Yields tab counts what you planted and gathered per crop, and how often each cross took. A History tab lists every plant and harvest on record, newest first. /garden to open.",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/DriftlessDigits/BalambGarden",
   "Tags": [
@@ -19,6 +19,6 @@
   "ImageUrls": [],
   "IconUrl": "https://raw.githubusercontent.com/DriftlessDigits/DalamudPluginRepo/main/plugins/BalambGarden/images/icon.png",
   "Punchline": "Your garden, tended. SeeDs, watered.",
-  "Changelog": "Every sowing now records what the other beds in that patch were growing at that moment, and which soil went in, so crosses that took or missed can be explained later (pots record their soil). It reads the game's own sow question to learn the soil and never clicks anything. Fixed: Forget record and Run cycle now work on the second click; Water All no longer leaves the last pot showing wilting; Tend All no longer stalls on a bed it can't target. A bed the cycle just replanted no longer briefly asks \"replanted without me?\". The run log names everything a harvest gave, crop and seed.",
+  "Changelog": "Simpler, cleaner Garden window: the old per-estate tabs are gone - everything lives on Garden, Yields, and History now. Rename estates right on their card, plant empty beds or pots and run patch cycles from floating pop-up windows that stay open if you click into the game, and Retire removed pots (two clicks) without losing their harvest history. Garden squares keep their solid colors with a ~ for clock-based states and X for dead plants, hovers stay short and clear, and the ripe line shows what is ready next with all crops on hover. Faster 5-second arrival checks clear ~ marks promptly even if you start tending right away, Yields wraps cross seeds cleanly, History dims planted rows and shows soil on hover, and Settings tucks pacing sliders behind an Advanced section. Your ledger upgrades automatically to v5 with a backup saved beside it.",
   "AcceptsFeedback": true
 }
