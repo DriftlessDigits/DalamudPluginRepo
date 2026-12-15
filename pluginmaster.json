@@ -1,6 +1,30 @@
 [
     {
         "Author": "DriftlessDigits",
+        "Name": "Scrooge",
+        "Punchline": "A gil saved is a gil earned.",
+        "Description": "\"You might say that everythin's for sale here in Ul'dah \u2014 as long as you've got the gil.\" \u2014 Momodi Modi",
+        "Changelog": "Simplified Scrooge across every surface: a single-screen Review workspace with inline market details and reversible decisions, a 4-room Gil Dashboard (Pulse, Retainers & Listings, Ventures & Desynth, Activity), 4 everyday Settings tabs with Advanced folded away, unified Reprice Listings and Full Round modes with clickable Round Summary highlights, built-in ilvl desynth baselines for fresh installs, and a unified Post'n'Pinch hotkey pricing pipeline.",
+        "InternalName": "Scrooge",
+        "AssemblyVersion": "3.1.0.0",
+        "RepoUrl": "https://github.com/DriftlessDigits/Scrooge",
+        "ApplicableVersion": "any",
+        "Tags": [
+            "Utility"
+        ],
+        "DalamudApiLevel": 15,
+        "IconUrl": "https://raw.githubusercontent.com/DriftlessDigits/DalamudPluginRepo/main/plugins/Scrooge/images/icon.png",
+        "ImageUrls": [],
+        "DownloadLinkInstall": "https://github.com/DriftlessDigits/Scrooge/releases/download/v3.1.0.0/latest.zip",
+        "IsHide": false,
+        "IsTestingExclusive": false,
+        "DownloadLinkTesting": "https://github.com/DriftlessDigits/Scrooge/releases/download/v3.1.0.0/latest.zip",
+        "DownloadLinkUpdate": "https://github.com/DriftlessDigits/Scrooge/releases/download/v3.1.0.0/latest.zip",
+        "DownloadCount": 0,
+        "LastUpdate": "1797299439"
+    },
+    {
+        "Author": "DriftlessDigits",
         "Name": "Balamb Garden",
         "Punchline": "Your garden, tended. SeeDs, watered.",
         "Description": "Gardening companion: stand by your garden and water, harvest, or replant a whole patch - or every ripe pot in the house - with one button, at a patient human pace. Keeps a ledger of what's planted where, when you watered it, and when it will be ripe (down to the afternoon). A Yields tab counts what you planted and gathered per crop, and how often each cross took. A History tab lists every plant and harvest on record, newest first. /garden to open.",
@@ -24,29 +48,5 @@
         "DownloadLinkUpdate": "https://github.com/DriftlessDigits/BalambGarden/releases/download/v0.5.0.0/latest.zip",
         "DownloadCount": 0,
         "LastUpdate": "1797114673"
-    },
-    {
-        "Author": "DriftlessDigits",
-        "Name": "Scrooge",
-        "Punchline": "A gil saved is a gil earned.",
-        "Description": "\"You might say that everythin's for sale here in Ul'dah \u2014 as long as you've got the gil.\" \u2014 Momodi Modi",
-        "Changelog": "Simplified Scrooge across every surface: a single-screen Review workspace with inline market details and reversible decisions, a 4-room Gil Dashboard (Pulse, Retainers & Listings, Ventures & Desynth, Activity), 4 everyday Settings tabs with Advanced folded away, unified Reprice Listings and Full Round modes with clickable Round Summary highlights, built-in ilvl desynth baselines for fresh installs, and a unified Post'n'Pinch hotkey pricing pipeline.",
-        "InternalName": "Scrooge",
-        "AssemblyVersion": "3.1.0.0",
-        "RepoUrl": "https://github.com/DriftlessDigits/Scrooge",
-        "ApplicableVersion": "any",
-        "Tags": [
-            "Utility"
-        ],
-        "DalamudApiLevel": 15,
-        "IconUrl": "https://raw.githubusercontent.com/DriftlessDigits/DalamudPluginRepo/main/plugins/Scrooge/images/icon.png",
-        "ImageUrls": [],
-        "DownloadLinkInstall": "https://github.com/DriftlessDigits/Scrooge/releases/download/v3.1.0.0/latest.zip",
-        "IsHide": false,
-        "IsTestingExclusive": false,
-        "DownloadLinkTesting": "https://github.com/DriftlessDigits/Scrooge/releases/download/v3.1.0.0/latest.zip",
-        "DownloadLinkUpdate": "https://github.com/DriftlessDigits/Scrooge/releases/download/v3.1.0.0/latest.zip",
-        "DownloadCount": 0,
-        "LastUpdate": "1797299439"
     }
 ]
